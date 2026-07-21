@@ -1,0 +1,34 @@
+{
+  "name": "smartfetch",
+  "version": "1.0.0",
+  "description": "Wrapper avanzado sobre fetch: timeout con cancelación real, reintentos automáticos y una interfaz limpia, sin dependencias de runtime.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "fetch",
+    "http",
+    "client",
+    "timeout",
+    "retry",
+    "typescript"
+  ],
+  "author": "Leonardo Chacón",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "typescript": "^5.9.3"
+  }
+}
